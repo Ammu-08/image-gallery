@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>📸 Image Gallery</h1>
+            <button id="darkModeToggle" class="btn-dark-mode">🌙</button>
+        </header>
+        
+        <!-- Search Bar -->
+        <div class="search-container">
+            <input type="text" id="searchInput" class="search-input" placeholder="Search images by title...">
+        </div>
+        
+        <!-- Filter Buttons -->
+        <div class="filter-container">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="nature">Nature</button>
+            <button class="filter-btn" data-category="animals">Animals</button>
+            <button class="filter-btn" data-category="technology">Technology</button>
+            <button class="filter-btn" data-category="people">People</button>
+            <button class="filter-btn" data-category="food">Food</button>
+        </div>
+        
+        <!-- Gallery Grid -->
+        <div id="gallery" class="gallery"></div>
+        
+        <!-- Load More Button -->
+        <div class="load-more-container">
+            <button id="loadMoreBtn" class="btn-load-more">Load More</button>
+        </div>
+        
+        <!-- No Results Message -->
+        <div id="noResults" class="no-results">
+            <p>No images found</p>
+        </div>
+    </div>
+    
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close">&times;</button>
+        <img id="lightboxImg" class="lightbox-img" src="" alt="">
+        <div class="lightbox-title" id="lightboxTitle"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
